@@ -20,7 +20,7 @@ The usage of the json loader is straight forward, either use the **File -> Open*
 
 ### Using an importer
 
-Once you have an importer plugin compiled and setted up in the _<elve_dir>/plugins/loaders/_ folder. Launching Elve will automatically load the plugin if it is valid. Then using the plugin is as simple as using the JSON Loader.
+Once you have an [[Loader Plugin]] compiled and setted up in the _<elve_dir>/plugins/loaders/_ folder. Launching Elve will automatically load the plugin if it is valid. Then using the plugin is as simple as using the JSON Loader.
 
 ## Store
 
@@ -51,7 +51,7 @@ There is currently no way to move several nodes around or to lock a batch of nod
 
 ## Provided transforms
 
-This section describe behaviour and usage of provided [[Transform Plugins]].
+This section describe behaviour and usage of provided [[Transform Plugin]]s.
 
 ### Select fans
 
@@ -67,8 +67,8 @@ This is here for historical reasons. This don't take selections into account and
 
 ## Layouts
 
-Via the **Layout** menu or with the dedicated commands, you can change the plugin used to layout your graph. The provided layout are two flavours of the same force-based system. One with level constraints and one without. To write your own layout system see [[Writting Plugins]].
+Via the **Layout** menu or with the dedicated commands, you can change the plugin used to layout your graph. The provided layout are two flavours of the same force-based system. One with level constraints and one without. To write your own layout system see [[Writting Plugins]] and [[Layout Plugin]].
 
 ## Looks
 
-Via the **Look** menu or with the dedicated commands, you can change the plugin used to draw your graph. The two provided default looks implements a dot-based minimalistic look and a block-based with differentiated inputs/outputs look. ⚠️ Please note that differentiated inputs/outputs are still in developpement in Elve and grouping node could lead to missconnected inputs/outputs. To write your look plugin see [[Writting Plugins]].
+Via the **Look** menu or with the dedicated commands, you can change the plugin used to draw your graph. The two provided default looks implements a dot-based minimalistic look and a block-based with differentiated inputs/outputs look. ⚠️ Please note that differentiated inputs/outputs are still in developpement in Elve and grouping node could lead to missconnected inputs/outputs. To write your look plugin see [[Writting Plugins]] and  [[Layout Plugin]].
