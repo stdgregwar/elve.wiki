@@ -1,0 +1,50 @@
+## GUI and CLI
+
+The main aim of Elve in terms of interactivity is to mirror action between Graphical User Interface and Command Line Interface. Meaning that anything can be done from both end equivalently. At the time of this writing, there are still some gaps and the mirror is not perfect. Further improvement of Elve could lead to a better interoperability but this is not in the priorities for the moment. One flagrant example of this is the plugin's options that are only available trough the CLI at the moment. Except for a Proof-Of-Concept GUI for the Level-Layout plugin provided.
+
+Keep in mind that there is a **help** command that list the different available commands. **Including** the different plugins that were loaded at Elve's launch. To obtain further information about the command you can issue **help -d** or **<command_name> -h**.
+
+## Loading circuits
+
+Elve provides two main way of loading circuits:
+* Using dedicated json format, this stores the whole visualization state
+* Using an importer plugin to load arbitrary logic data
+
+### JSON Loader
+
+The usage of the json loader is straight forward, either use the **File -> Open** menu or use the **read_graph <path>** command to load a graph in the Store.
+
+### Using an importer
+
+Once you have an importer plugin compiled and setted up in the _<elve_dir>/plugins/loaders/_ folder. Launching Elve will automatically load the plugin if it is valid. Then using the plugin is as simple as using the JSON Loader.
+
+## Store
+
+Once graph is loaded. You may see it in the store panel that is normaly at the left of the window. This is in fact one of the view to the store. You can, as always, access the store from the command line (see **store** command). Double clicking on the graph in the view will show it in the Main Viewport. Please not that depending of the size of the graph this may takes some time, and as we are writing it is known that the window could become unresponsive while showing the graph. Once the graph is pre-simulated you should see it at the right.
+
+## Main Viewport
+
+The graph being shown, you can now interact with it. The main viewport provides intuitive drag and drop way of moving things around and you can see information about the nodes by hovering the cursor on it.
+
+### Viewport must-know keys and tricks
+
+* 'Space bar' pauses the simulation
+* 'Q' quick simulate to allow skipping stabilizing state of the graph
+* Keys '1' to '9','0' allow to switch Selection Masks
+* Maintain left click on a node to grab it
+* Maintain 'Ctrl' while grabbing to toggle _Node lock_
+* Right click to select a single node
+* Selection modifiers:
+  * 'Shift' to add to current selection
+  * 'Ctrl' to subb from current selection
+
+* 'A' toggle selection, meaning that it either clears or select all
+* 'R' enable rectangular selection
+* 'G' collapse selected nodes in a group node, nested groups are allowed
+* 'U' expand selected cluster nodes, expands only one level
+
+There is currently no way to move several nodes around or to lock a batch of nodes.
+
+## Provided transforms
+
+Todo
