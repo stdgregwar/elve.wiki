@@ -9,4 +9,4 @@ Elve framework is splitted in parts, including:
 * ELVE app: uses the core to provide a stand-alone visualization software
 * Plugins: allow extension of the behaviour of the tool. Loadable by both standalone ELVE and embedded ELVE Core.
 
-As a beginner with ELVE app you might want to take a look at the first steps.
+As a beginner with ELVE app you might want to take a look at the [[First Steps]].
