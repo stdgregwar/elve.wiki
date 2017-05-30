@@ -71,4 +71,4 @@ Via the **Layout** menu or with the dedicated commands, you can change the plugi
 
 ## Looks
 
-Via the **Look** menu or with the dedicated commands, you can change the plugin used to draw your graph. The two provided default looks implements a dot-based minimalistic look and a block-based with differentiated inputs/outputs look. ⚠️ Please note that differentiated inputs/outputs are still in developpement in Elve and grouping node could lead to missconnected inputs/outputs. To write your look plugin see [[Writting Plugins]] and  [[Layout Plugin]].
+Via the **Look** menu or with the dedicated commands, you can change the plugin used to draw your graph. The two provided default looks implements a dot-based minimalistic look and a block-based with differentiated inputs/outputs look. ⚠️ Please note that differentiated inputs/outputs are still in developpement in Elve and grouping node could lead to missconnected inputs/outputs. To write your look plugin see [[Writting Plugins]] and  [[Look Plugin]].
