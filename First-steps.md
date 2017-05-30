@@ -47,4 +47,24 @@ There is currently no way to move several nodes around or to lock a batch of nod
 
 ## Provided transforms
 
-Todo
+This section describe behaviour and usage of provided [[Transform]] plugins.
+
+### Select fans
+
+The **fanselect** command allow to get fan-in or fan-out cones of the current selection in a selection (the current one by default, overriding current selection). Please note that it only select nodes, coloring of the edges is a side effect and don't reflect actual paths. See **fanselect -h** for more details.
+
+### Extract selection
+
+The **extract** transform takes the selected subset of the logic graph and creates a new graph with fan-in and fan-out as respectively input and outputs.
+
+### **cluster** command
+
+This is here for historical reasons. This don't take selections into account and apply a simple and greedy algorithm on the whole graph. See the paper for more details. Please note that this is still usefull to cut down the node count if your graph is too big to be visualized.
+
+## Layouts
+
+Via the **Layout** menu or with the dedicated commands, you can change the plugin used to layout your graph. The provided layout are two flavours of the same force-based system. One with level constraints and one without. To write your own layout system see [[Writting Plugins]].
+
+## Looks
+
+Via the **Look** menu or with the dedicated commands, you can change the plugin used to draw your graph. The two provided default looks implements a dot-based minimalistic look and a block-based with differentiated inputs/outputs look. ⚠️ Please note that differentiated inputs/outputs are still in developpement in Elve and grouping node could lead to missconnected inputs/outputs. To write your look plugin see [[Writting Plugins]].
