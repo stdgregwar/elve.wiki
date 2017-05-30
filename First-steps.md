@@ -47,7 +47,7 @@ There is currently no way to move several nodes around or to lock a batch of nod
 
 ## Provided transforms
 
-This section describe behaviour and usage of provided [[Transform]] plugins.
+This section describe behaviour and usage of provided [[Transform Plugins]].
 
 ### Select fans
 
