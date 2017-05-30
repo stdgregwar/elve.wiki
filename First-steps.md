@@ -4,6 +4,10 @@ The main aim of Elve in terms of interactivity is to mirror action between Graph
 
 Keep in mind that there is a **help** command that list the different available commands. **Including** the different plugins that were loaded at Elve's launch. To obtain further information about the command you can issue **help -d** or **<command_name> -h**.
 
+## Undoing - Redoing
+
+⚠️ There is no such thing for now in Elve so our only advice is to save frequently while manipulating graphs.
+
 ## Loading circuits
 
 Elve provides two main way of loading circuits:
