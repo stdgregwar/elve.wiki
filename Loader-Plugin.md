@@ -42,8 +42,7 @@ For example, to just create a empty Node you could just do:
 b.setType("myNodeName",NodeType::NODE);
 ```
 
-Of course this line is often just necessary as the default node type is NODE. So if you just set any property of your
-node it gets created and assigned default values.
+Of course this line is often just unnecessary as the default node type is NODE. So if you just set any property of yournode it gets created and assigned default values.
 
 Properties you might want to set are:
 * type, if the node is an input/output/cluster or combination of these
