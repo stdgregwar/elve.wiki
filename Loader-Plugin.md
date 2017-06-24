@@ -63,10 +63,10 @@ b.setDependencies(name,{"ancestor1","ancestor2"}); //Setup ancestors of the node
 b.addProperty(name,"color","0xF00"); //Set the color property of the node to red
 b.setInputNames(name,{"fromAncestor1", "fromAncestor2"}); //Setting the inputs names, order is preserved, this modify the inputCount accordingly.
 ```
-
+For concrete examples, see [GEXFLoader](https://github.com/stdgregwar/elve/blob/master/Plugins/GEXFLoader/GEXFLoader.cpp) or [BLIFLoader](https://github.com/stdgregwar/elve/blob/master/Plugins/BlifLoaderPlugin/BlifLoader.cpp)
 ## Loading hierarchies
 
-To directly load a graph with ungroupable-groups, the whole graph must first be built flat (without any groups). Then using either the _Graph::group_ or Graph::fastGroup methods to group the nodes. This will create a new SharedGraph with the groups set up. To make multiple depths of groups, nodes must be grouped in the right order, but it may appear that, for the moment, this could be done only with calls to _Graph::group_. So it is better to stick with _Graph::group_ while doing multiple levels of groups, although it will be much slower than fastGroup. In the future, builder for layered groups should be provided for easier use.
+To directly load a graph with ungroupable-groups, the whole graph must first be built flat (without any groups). Then either the _Graph::group_ or Graph::fastGroup methods should be used to group the nodes. This will create a new SharedGraph with the groups set up. To make multiple depths of groups, nodes must be grouped in the right order, but it may appear that, for the moment, this could be done only with calls to _Graph::group_. So it is better to stick with _Graph::group_ while doing multiple levels of groups, although it will be much slower than fastGroup. In the future, builder for layered groups should be provided for easier use.
 
 ## Building the graph with particular configurations
 
