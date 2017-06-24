@@ -23,7 +23,7 @@ Elve::SharedGraph load(const QString &filepath) override;
 ```
 whose prototype is self-explanatory: a path is passed to the method and the latter should return a valid _Elve::SharedGraph_.
 
-If new plugin folder and files were created using the corresponding template (see [[Writting Plugins]]) method implementation should look like this:
+If new plugin folder and files were created using the corresponding template (see [[Writing Plugins]]) method implementation should look like this:
 
 ```c++
 SharedGraph LoaderName::load(const QString &filepath) {
