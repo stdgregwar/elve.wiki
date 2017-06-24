@@ -2,7 +2,7 @@ The transform plugins allow applying an arbitrary transformation to [ExtendGraph
 
 # Usage
 
-As all plugins, the Transforms can be used from the GUI and the CLI. but please note that since at the moment there is no way to modify plugin options from the GUI and the Transforms are expected to use plugin options a lot. The GUI would not be of much use here.
+As all plugins, the Transforms can be used from the GUI and the CLI. But please note that since at the moment there is no way to modify plugin options from the GUI, and the Transforms are expected to use plugin options a lot, the GUI would not be of much use here.
 
 # Development
 
