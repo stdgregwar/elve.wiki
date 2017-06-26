@@ -1,12 +1,10 @@
-### ELVE
+### ELVE: ELVE Logic Visualisation Engine
 
-Elve stand for ELVE Logic Visualization Engine.
+ELVE can be used in two different ways: First of all, it is a desktop application for visualisation of logic circuits. Second, it can be included in other frameworks as a library that provides primitives for logic visualisation.
 
-It is both an desktop application and a Library that you can include in your own framework and provides primitives and more for logic visualization and more.
+ELVE's framework consists of the following parts.
+* A core library, which you should include and link against to embed ELVE in your application.
+* ELVE application, which uses the core library to provide a stand-alone visualisation software.
+* Plug-ins, which extend the behaviour of the tool. The plug-ins can be loaded both by the stand-alone ELVE application and can be embedded into the core library.
 
-Elve framework is splitted in parts, including:
-* Core library: what you should include and link against to embed ELVE in your app.
-* ELVE app: uses the core to provide a stand-alone visualization software
-* Plugins: allow extension of the behaviour of the tool. Loadable by both standalone ELVE and embedded ELVE Core.
-
-As a beginner with ELVE app you might want to take a look at the [[First Steps]].
+The [[First Steps]] page explains how to start using the ELVE application.
