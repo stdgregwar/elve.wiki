@@ -6,4 +6,4 @@ Since the standard input is redirected automatically to the internal terminal, y
 
     cat myelvescript.ext | ./Elve
 
-And of course, this also allows software to launch Elve frontend as a subprocess and invoke commands automatically trough stdin.
+And of course, this also allows software to launch Elve frontend as a subprocess and invoke commands automatically through stdin.
