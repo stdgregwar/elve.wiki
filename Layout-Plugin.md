@@ -46,7 +46,7 @@ Sample code (simplified LevelLayout implementation)
     }
 ```
 
-This only generates all the points and data related constraints. If, as it is often the case edges are to be taken in account. A second pass is needed to add spring forces:
+This only generates all the points and data related constraints. If, as it is often the case, edges are to be taken in account. A second pass is needed to add spring forces:
 
 ```c++
     for(const auto& p : graph->nodes()) {
