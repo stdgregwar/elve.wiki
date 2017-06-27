@@ -6,7 +6,7 @@ Most of ELVE's actions are mirrored between the GUI and the CLI. In theory, anyt
 
 ## Available Commands
 
-A list of all available commands is provided through the command **help**. 
+A list of all available commands is provided through the command **help** or on the [[Command List]] page.
 
 A detailed information about any command can be obtained by issuing **<command_name> -h**.
 
@@ -26,7 +26,7 @@ The usage of the JSON loader is straight forward, either use the **File -> Open*
 
 ### Using an importer
 
-Once you have an [[Loader Plug-in]] compiled and set up in the _<elve_dir>/plugins/loaders/_ folder. Launching ELVE will automatically load the plug-in if it is valid. Then using the plug-in is as simple as using the JSON Loader.
+Once you have an [[Loader Plug‐in]] compiled and set up in the _<elve_dir>/plugins/loaders/_ folder. Launching ELVE will automatically load the plug-in if it is valid. Then using the plug-in is as simple as using the JSON Loader.
 
 ## Store
 
@@ -57,7 +57,7 @@ There is currently no way to move several nodes around or to lock a batch of nod
 
 ## Provided transforms
 
-This section describes behaviour and usage of provided [[Transform Plug-in]]s.
+This section describes behaviour and usage of provided [[Transform Plug‐in]]s.
 
 ### Select fans
 
@@ -73,8 +73,8 @@ This is here for historical reasons. This doesn't take selections into account a
 
 ## Layouts
 
-Via the **Layout** menu or with the dedicated commands, you can change the plug-in used to layout your graph. The provided layout are two flavours of the same force-based system. One with level constraints and one without. To write your own layout system see [[Writting Plug-ins]] and [[Layout Plug-in]].
+Via the **Layout** menu or with the dedicated commands, you can change the plug-in used to layout your graph. The provided layout are two flavours of the same force-based system. One with level constraints and one without. To write your own layout system see [[Writing Plug‐ins]] and [[Layout Plug‐in]].
 
 ## Looks
 
-Via the **Look** menu or with the dedicated commands, you can change the plug-in used to draw your graph. The two provided default looks implements a dot-based minimalistic look and a block-based with differentiated inputs/outputs look. ⚠️ Please note that differentiated inputs/outputs are still in development in ELVE and grouping node could lead to disconnected inputs/outputs. To write your look plug-in see [[Writting Plug-ins]] and  [[Look Plug-in]].
+Via the **Look** menu or with the dedicated commands, you can change the plug-in used to draw your graph. The two provided default looks implements a dot-based minimalistic look and a block-based with differentiated inputs/outputs look. ⚠️ Please note that differentiated inputs/outputs are still in development in ELVE and grouping node could lead to disconnected inputs/outputs. To write your look plug-in see [[Writing Plug‐ins]] and  [[Look Plug‐in]].
