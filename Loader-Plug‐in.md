@@ -48,11 +48,11 @@ b.setType("myNodeName",NodeType::NODE);
 Of course, this line is often just unnecessary as the default node type is NODE. So if any other property of the node is set, it gets created and assigned default values for the other properties.
 
 Most used properties are the following:
-* type, if the node is an input/output/cluster or combination of these
-* IOIndex, if the node is an input/output, it gives inputs/output an order
-* dependencies, that's the way nodes are connected, adding a node A to dependencies of a node B will make an edge from A to B, dependencies are, for short, the fan-in of a node. Adding dependencies with choose of the input and output the edge comes from/goes to is a bit more involved. See overloadings of the setDependencies method in the [documentation](https://stdgregwar.github.io/elve/html/classElve_1_1GraphData_1_1Builder.html)
+* type, if the node is an input/output/cluster or combination of these.
+* IOIndex, if the node is an input/output, it gives inputs/output an order.
+* dependencies, that's the way nodes are connected, adding a node A to dependencies of a node B will make an edge from A to B, dependencies are, for short, the fan-in of a node. Adding dependencies with choose of the input and output the edge comes from/goes to is a bit more involved. See overloadings of the setDependencies method in the [documentation](https://stdgregwar.github.io/elve/html/classElve_1_1GraphData_1_1Builder.html).
 * properties, this seems redundant but these are arbitrary properties that can be attached to the node, some of them are taken into account by other plugin's if provided. For example: 'level'.
-* [input/output]Names allow setting the name of inputs and output of the node
+* [input/output]Names allow setting the name of inputs and output of the node.
 
 The following sample code gives examples for the above properties:
 ```c++
