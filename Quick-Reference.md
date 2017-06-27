@@ -14,7 +14,7 @@ A detailed information about any command can be obtained by issuing **<command_n
 
 ⚠️ There is no such thing for now in ELVE so our only advice is to save frequently while manipulating graphs.
 
-## Loading circuits
+## Loading Circuits
 
 ELVE provides two main ways of loading circuits.
 * Using dedicated JSON format, this stores the whole visualisation state.
@@ -24,7 +24,7 @@ ELVE provides two main ways of loading circuits.
 
 The usage of the JSON loader is straight forward, either use the **File -> Open** menu or use the **read_graph <path>** command to load a graph in the Store.
 
-### Using an importer
+### Using an Importer
 
 Once you have an [[Loader Plug‐in]] compiled and set up in the _<elve_dir>/plugins/loaders/_ folder. Launching ELVE will automatically load the plug-in if it is valid. Then using the plug-in is as simple as using the JSON Loader.
 
@@ -36,7 +36,7 @@ Once a graph is loaded. You may see it in the store panel that is normally at th
 
 Once the graph is shown, you can interact with it. The main viewport provides an intuitive drag-and-drop way of moving things around and you can see information about the nodes by hovering the cursor over it.
 
-### Viewport must-know keys and tricks
+### Viewport Must-know Keys and Tricks
 
 * 'Spacebar' pauses the simulation
 * 'Q' quick simulate to allow skipping stabilising state of the graph
@@ -55,19 +55,19 @@ Once the graph is shown, you can interact with it. The main viewport provides an
 
 There is currently no way to move several nodes around or to lock a batch of nodes.
 
-## Provided transforms
+## Provided Transforms
 
 This section describes behaviour and usage of provided [[Transform Plug‐in]]s.
 
-### Select fans
+### Select Fans
 
 The **fanselect** command allow to get fan-in or fan-out cones of the current selection in a selection (the current one by default, overriding current selection). Please note that it only select nodes, coloring of the edges is a side effect and don't reflect actual paths. See **fanselect -h** for more details.
 
-### Extract selection
+### Extract Selection
 
 The **extract** transform takes the selected subset of the logic graph and creates a new graph with fan-in and fan-out as respectively input and outputs.
 
-### **cluster** command
+### **cluster** Command
 
 This is here for historical reasons. This doesn't take selections into account and apply a simple and greedy algorithm on the whole graph. See the paper for more details. Please note that this is still useful to cut down the node count if your graph is too big to be visualised.
 
