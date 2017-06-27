@@ -5,6 +5,6 @@ ELVE can be used in two different ways: First of all, it is a desktop applicatio
 ELVE's framework consists of the following parts.
 * A core library, which you should include and link against to embed ELVE in your application.
 * ELVE application, which uses the core library to provide a stand-alone visualisation software.
-* Plug-ins, which extend the behaviour of the tool. The plug-ins can be loaded both by the stand-alone ELVE application and can be embedded into the core library.
+* Plug-ins, which extend the behaviour of the tool. The plug-ins can be loaded both by the stand-alone ELVE application and the core library that can be embedded into any other software.
 
 The [[First Steps]] page explains how to start using the ELVE application.
