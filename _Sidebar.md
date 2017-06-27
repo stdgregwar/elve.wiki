@@ -1,9 +1,9 @@
 * [Home](https://github.com/stdgregwar/elve/wiki)
 * [First Steps](https://github.com/stdgregwar/elve/wiki/First-steps)
 * [ELVE alternative usage](https://github.com/stdgregwar/elve/wiki/ELVE-alternative-usage)
-* [Writing Plug-ins](https://github.com/stdgregwar/elve/wiki/Writing-Plug-ins)
-  * [Loader Plug-in](https://github.com/stdgregwar/elve/wiki/Loader-Plugin)
-  * [Export Plug-in](https://github.com/stdgregwar/elve/wiki/Export-Plugin)
-  * [Layout Plug-in](https://github.com/stdgregwar/elve/wiki/Layout-Plugin)
-  * [Look Plug-in](https://github.com/stdgregwar/elve/wiki/Look-Plugin)
-  * [Transform Plug-in](https://github.com/stdgregwar/elve/wiki/Transform-Plugin)
+* [[Writing Plug‐ins]]
+  * [[Loader Plug‐in]]
+  * [[Export Plug‐in]]
+  * [[Layout Plug‐in]]
+  * [[Look Plug‐in]]
+  * [[Transform Plug‐in]]
