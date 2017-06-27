@@ -1,6 +1,10 @@
 The Transform interface allows implementing algorithms,
 such as the clustering algorithms, that receive a graph and output a new graph with a different set of nodes
 and edges.
+
+Default transform plug-ins are [Fan-Select](https://github.com/stdgregwar/elve/tree/master/Plugins/Fan-Select) and
+[Extract](https://github.com/stdgregwar/elve/tree/master/Plugins/Extract).
+
 # Usage
 
 As all plugins, the Transforms can be used from the GUI and the CLI. But please note that since at the moment there is no way to modify plugin options from the GUI, and the Transforms are expected to use plugin options a lot, the GUI would not be of much use here.
