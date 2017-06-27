@@ -13,7 +13,7 @@ from a template. Then just open .h and .cpp file in your plugin and follow the c
 
 Specialised instructions for each plugin type is available on its plugin page.
 
-# Plug-in options
+# Plug-in Options
 
 Theses options are the ones beeing passed as arguments when invoking commands from the CLI. They are crucial to controlling the behaviour of the plugins. When writing plugin's, exposing the right set of options is crucial and done this way (sample from The LevelLayout plug-in).
 
