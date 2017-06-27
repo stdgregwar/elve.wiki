@@ -49,7 +49,7 @@ The duty of any look plugin is to instantiate subclasses of _Elve::NodeLook_ and
 
 ### Elve::NodeLook
 
-Node looks subclasses indirectly inherit from QGraphicsItemGroup (and Movable, making the connection from the [[Layout Plugin]]). Hence it is a good idea to look at Qt's [QGraphicsItemGroup documentation](http://doc.qt.io/qt-5/qgraphicsitemgroup.html) to keep in mind what are the possibilities.
+Node looks subclasses indirectly inherit from QGraphicsItemGroup (and Movable, making the connection from the [[Layout Plug‐in]]). Hence it is a good idea to look at Qt's [QGraphicsItemGroup documentation](http://doc.qt.io/qt-5/qgraphicsitemgroup.html) to keep in mind what are the possibilities.
 
 The only methods that are mandatory to override are:
 
