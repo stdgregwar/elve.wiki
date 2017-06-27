@@ -28,7 +28,7 @@ At the time of writing, there are two transform types
 
 ## Implementation
 
-If new plugin folder and files were created using the corresponding template (see [[Writing Plug ins]]), method implementation should look like this:
+If new plugin folder and files were created using the corresponding template (see [[Writing Plug‐ins]]), method implementation should look like this:
 
 ```c++
 SharedEGraph TransformName::transform(const SharedEGraph& eg) {
