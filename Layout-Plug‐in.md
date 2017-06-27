@@ -2,7 +2,8 @@ The Layout interface allows to implement different
 layout systems that define the position of the nodes and
 create different visualisations of the graph.
 
-Default layout plug-in is [LevelLayout](https://github.com/stdgregwar/elve/tree/master/Plugins/LevelLayoutPlugin).
+Default layout plug-in are [LevelLayout](https://github.com/stdgregwar/elve/tree/master/Plugins/LevelLayoutPlugin) and
+[SimpleLayout](https://github.com/stdgregwar/elve/tree/master/Plugins/SimpleLayoutPlugin).
 
 # Usage
 To use file loader plug-ins their shared libraries (.so,.dll,.dynlib...) must be placed in:
