@@ -1,4 +1,5 @@
 * [Home](https://github.com/stdgregwar/elve/wiki)
+* [[First Steps]]
 * [[Quick Reference]]
 * [[Stdin Control]]
 * [[Writing Plug‐ins]]
