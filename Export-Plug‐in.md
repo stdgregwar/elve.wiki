@@ -3,6 +3,8 @@ graph representation and write either the circuit description
 into a file, or output the visualisation in a file for
 further use.
 
+Default export plug-in is [SvgExporter](https://github.com/stdgregwar/elve/tree/master/Plugins/SvgExporterPlugin).
+
 # Usage
 
 The use file writer plug-ins their shared libraries (.so, .dll, .dynlib) must be placed in:
