@@ -1,5 +1,6 @@
-The transform plugins allow applying an arbitrary transformation to [ExtendGraphs](https://stdgregwar.github.io/elve/html/classElve_1_1ExtendedGraph.html). This can go from modifying selections to fully rewriting it.
-
+The Transform interface allows implementing algorithms,
+such as the clustering algorithms, that receive a graph and output a new graph with a different set of nodes
+and edges.
 # Usage
 
 As all plugins, the Transforms can be used from the GUI and the CLI. But please note that since at the moment there is no way to modify plugin options from the GUI, and the Transforms are expected to use plugin options a lot, the GUI would not be of much use here.
