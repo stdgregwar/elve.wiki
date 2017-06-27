@@ -3,6 +3,8 @@ initialize the internal graph representation. Each input file format can
 be supported by a different plug-in. For example, the existing BLIF
 loader plug-in allows reading circuits from BLIF files.
 
+Default loader plug-ins are [BlifLoader](https://github.com/stdgregwar/elve/tree/master/Plugins/BlifLoaderPlugin) and [GEXFLoader](https://github.com/stdgregwar/elve/tree/master/Plugins/GEXFLoader).
+
 # Usage
 To use file loader plug-ins their shared libraries (.so,.dll,.dynlib...) must be placed in:
 
