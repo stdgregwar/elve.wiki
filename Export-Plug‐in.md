@@ -1,4 +1,7 @@
-File Writer plug-ins are meant to allow the user to add exporting capabilities to the engine, their behaviour is symmetrical with respect to File File Loaders plug-ins.
+The File Writer interface allows reading the internal
+graph representation and write either the circuit description
+into a file, or output the visualisation in a file for
+further use.
 
 # Usage
 
