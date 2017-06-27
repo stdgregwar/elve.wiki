@@ -7,4 +7,6 @@ ELVE's framework consists of the following parts.
 * ELVE application, which uses the core library to provide a stand-alone visualisation software.
 * Plug-ins, which extend the behaviour of the tool. The plug-ins can be loaded both by the stand-alone ELVE application and the core library that can be embedded into any other software.
 
-The [[First Steps]] page explains how to start using the ELVE application.
+### Begin with ELVE
+* [[Quick Reference]] page explains the general usage of ELVE.
+* [[Writing Plug‐ins]] page explains how to develop plugins to extend ELVE.
