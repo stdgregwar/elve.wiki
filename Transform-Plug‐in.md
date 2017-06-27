@@ -19,7 +19,7 @@ Elve::SharedEGraph transform(const Elve::SharedEGraph& eg) override;
 
 An extended graph is given and the method must return an extended graph.
 
-## Transform type
+## Transform Type
 
 For the engine to comply with the transformation achieved in the plug-in. Proper transform type must be set when calling the _ELVE_TRANSFORM_ macro in the plugin header:
 
