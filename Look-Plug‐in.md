@@ -1,5 +1,7 @@
 Look plug-ins define how nodes are drawn to the screen, and how the user can further interact with them. They are the last stage of ELVE visualization pipeline and their implementation is very tied to Qt's ways of drawing and interacting.
 
+Default look plug-ins are [BasicLook](https://github.com/stdgregwar/elve/tree/master/Plugins/BasicLookPlugin) and 
+[BlockLook](https://github.com/stdgregwar/elve/tree/master/Plugins/BlockLookPlugin).
 # Usage
 
 To use looks plug-ins their shared libraries (.so,.dll,.dynlib...) must be placed in:
