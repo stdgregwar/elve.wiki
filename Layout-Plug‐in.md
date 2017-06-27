@@ -1,4 +1,6 @@
-Layout plug-ins are pieces of codes that transform the abstract graph data structure in an interactive and Movable model.
+The Layout interface allows to implement different
+layout systems that define the position of the nodes and
+create different visualisations of the graph.
 
 # Usage
 To use file loader plug-ins their shared libraries (.so,.dll,.dynlib...) must be placed in:
