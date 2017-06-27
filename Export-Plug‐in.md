@@ -59,7 +59,7 @@ Here is an example of Graph traversal:
 
 Of course, STL iterators higher order functions could be used to express your serializer.
 
-## Exporting graphical results
+## Exporting Graphical Results
 
 Many approaches are possible, for example, the sample [SVG-Exporter](https://github.com/stdgregwar/elve/blob/master/Plugins/SvgExporterPlugin/SvgExporterPlugin.cpp) uses the QGraphicsScene to directly output SVG using Qt primitives. But the user is free to choose how to output result.
 
