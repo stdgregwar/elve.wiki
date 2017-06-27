@@ -7,3 +7,4 @@
   * [[Layout Plug‐in]]
   * [[Look Plug‐in]]
   * [[Transform Plug‐in]]
+* [[Command List]]
