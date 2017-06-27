@@ -24,7 +24,7 @@ void setGraph(Elve::SharedGraph g) override;
 ```
 It must initialize the layout plug-in with a skeletal representation of the given graph. While it sounds a bit strange it will become clearer with further reading.
 
-## Force-based layouts
+## Force-Based Layouts
 
 ELVE comes with a small built-in point based physical engine. Which is directly included in the [Elve::LayoutPlugin](https://stdgregwar.github.io/elve/html/classElve_1_1LayoutPlugin.html) abstract class. This is the easiest way to create force based layouts in Elve.
 
@@ -70,7 +70,7 @@ This only generates all the points and data related constraints. If, as it is of
 
 It is always possible to add new force type by subclassing _Elve::Force_ and using _Elve::System::addForce_ to add the new force to a point.
 
-## Non-force based layout
+## Non-Force Based Layouts
 
 When writing non-force based layout, it is still necessary to use the provided system and add points. You can then move theses points arbitrarily by overriding the _Elve::LayoutPlugin::tick_ method to prevent system from simulating the default way. Using _Elve::Point::setPos_ and _Elve::Point::notify_ to apply the change to the visual representation of the nodes.
 
