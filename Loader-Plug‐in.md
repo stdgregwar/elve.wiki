@@ -70,9 +70,7 @@ To directly load a graph with ungroupable-groups, the whole graph must first be 
 
 ## Building the graph with particular configurations
 
-Calls to _Graph::group_ allows to create groups of nodes... but what if parts of the graph should be hidden? Or some edge should be routed differently?
-
-The response is: Aliases and Exclusion
+Calls to _Graph::group_ allows to create groups of nodes. But if some part of the graph are to be hidden, or some edges must be routed differently, Aliases and Exclusion must be used.
 
 By using an overloaded constructor for the Graph. Additional information can be provided and the Graph will be created with holes and redirections. This is how groups are done under-the-hood.
 Aliases and Excluded type are pretty easy to construct by looking at the Graph [documentation](https://stdgregwar.github.io/elve/html/classElve_1_1Graph.html).
