@@ -1,4 +1,4 @@
-This tutorial explains manipulations and while using ELVE for the first time.
+This tutorial explains manipulations while using ELVE for the first time.
 
 ### 1 Opening ELVE
 ![First Screen](https://github.com/stdgregwar/elve/raw/wiki-resources/images/tuto/screen1.png)
