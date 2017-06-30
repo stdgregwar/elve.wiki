@@ -10,10 +10,6 @@ A list of all available commands is provided through the command **help** or on 
 
 A detailed information about any command can be obtained by issuing **<command_name> -h**.
 
-## Undo - Redo
-
-⚠️ There is no such thing for now in ELVE so our only advice is to save frequently while manipulating graphs.
-
 ## Loading Circuits
 
 ELVE provides two main ways of loading circuits.
@@ -78,3 +74,7 @@ Via the **Layout** menu or with the dedicated commands, you can change the plug-
 ## Looks
 
 Via the **Look** menu or with the dedicated commands, you can change the plug-in used to draw your graph. The two provided default looks implements a dot-based minimalistic look and a block-based with differentiated inputs/outputs look. ⚠️ Please note that differentiated inputs/outputs are still in development in ELVE and grouping node could lead to disconnected inputs/outputs. To write your look plug-in see [[Writing Plug‐ins]] and  [[Look Plug‐in]].
+
+## Undo - Redo
+
+⚠️ There is no such thing for now in ELVE so our only advice is to save frequently while manipulating graphs.
