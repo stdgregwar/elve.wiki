@@ -5,17 +5,6 @@ create different visualisations of the graph.
 Default layout plug-in are [LevelLayout](https://github.com/stdgregwar/elve/tree/master/Plugins/LevelLayoutPlugin) and
 [SimpleLayout](https://github.com/stdgregwar/elve/tree/master/Plugins/SimpleLayoutPlugin).
 
-# Usage
-To use file loader plug-ins their shared libraries (.so,.dll,.dynlib...) must be placed in:
-
-    <elve_root>/plugins/layouts
-
-They are then available through the _Layout_ menu and via the CLI by issuing commands of this form:
-
-    <layout_cli_name>_layout [options]
-
-Using CLI or GUI is fully equivalent, as the GUI button will construct the commands and issue them. Modulo the fact that GUI still can't provide _[options]_ which restrain the use of layouts from it.
-
 # Development
 
 The only mandatory method that must be overridden to wrote a Layout plug-in is:
@@ -75,3 +64,14 @@ It is always possible to add new force type by subclassing _Elve::Force_ and usi
 When writing non-force based layout, it is still necessary to use the provided system and add points. You can then move theses points arbitrarily by overriding the _Elve::LayoutPlugin::tick_ method to prevent system from simulating the default way. Using _Elve::Point::setPos_ and _Elve::Point::notify_ to apply the change to the visual representation of the nodes.
 
 This is to be better documented and tested.
+
+# Usage
+To use file loader plug-ins their shared libraries (.so,.dll,.dynlib...) must be placed in:
+
+    <elve_root>/plugins/layouts
+
+They are then available through the _Layout_ menu and via the CLI by issuing commands of this form:
+
+    <layout_cli_name>_layout [options]
+
+Using CLI or GUI is fully equivalent, as the GUI button will construct the commands and issue them. Modulo the fact that GUI still can't provide _[options]_ which restrain the use of layouts from it.
