@@ -5,17 +5,6 @@ loader plug-in allows reading circuits from BLIF files.
 
 Default loader plug-ins are [BlifLoader](https://github.com/stdgregwar/elve/tree/master/Plugins/BlifLoaderPlugin) and [GEXFLoader](https://github.com/stdgregwar/elve/tree/master/Plugins/GEXFLoader).
 
-# Usage
-To use file loader plug-ins their shared libraries (.so,.dll,.dynlib...) must be placed in:
-
-    <elve_root>/plugins/loaders
-
-they are then available trough the _File->Import_ menu and trough the CLI by issuing commands of this form:
-
-    load_<plugin_cli_name> <filepath>
-
-Using CLI or GUI is fully equivalent, as the GUI button will construct the commands and issue them.
-
 # Development
 
 ## Basics
@@ -78,3 +67,14 @@ By using an overloaded constructor for the Graph. Additional information can be 
 Aliases and Excluded type are pretty easy to construct by looking at the Graph [documentation](https://stdgregwar.github.io/elve/html/classElve_1_1Graph.html).
 
 It is good to keep in mind that Aliases are separated for inputs and outputs and that they are evaluated recursively. Meaning that if A is aliased to B and B aliased to C. And edge from D to A will be changed to be an edge from D to C.
+
+# Usage
+To use file loader plug-ins their shared libraries (.so,.dll,.dynlib...) must be placed in:
+
+    <elve_root>/plugins/loaders
+
+they are then available trough the _File->Import_ menu and trough the CLI by issuing commands of this form:
+
+    load_<plugin_cli_name> <filepath>
+
+Using CLI or GUI is fully equivalent, as the GUI button will construct the commands and issue them.
