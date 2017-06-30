@@ -27,7 +27,7 @@ For the engine to comply with the transformation achieved in the plug-in. Proper
 ELVE_TRANSFORM(TransformName,"GUI title","cmd_line_name",Elve::TransformType::OTHER)
 ```
 
-At the time of writing, there are two transform types
+There are two transform types:
 * SELECTION, only graph selection is modified and transform return same graph as given.
 * OTHER, the graph could be fully altered and it is duty of the plug-in to return a copy of the graph, not making any change to the given one
 
@@ -42,7 +42,7 @@ SharedEGraph TransformName::transform(const SharedEGraph& eg) {
 }
 ```
 
-Notice that we don't do a copy of the internal graph here because it is immutable so 
+Notice that we don't do a copy of the internal graph here because it is immutable. 
 
 Existing code is often to be conserved as it ensures that layouts and look will be transmitted to the new graph. If the transformation type is _OTHER_ then a new graph must be created. Existing SharedData are often to be re-used for the new graph. Like in this small example where we only exclude some nodes from the graph:
 
