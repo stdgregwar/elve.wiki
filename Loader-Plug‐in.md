@@ -60,10 +60,10 @@ The following sample code gives examples for the above properties:
 ```c++
 auto name = "sampleOutputNode";
 b.setType(name,NodeType::OUTPUT); //Node is an output
-b.setIOIndex(name,2); //Node is third output
-b.setDependencies(name,{"ancestor1","ancestor2"}); //Setup ancestors of the node
+b.setIoIndex(name,2); //Node is third output
+b.setDependencies(name,Names{"ancestor1","ancestor2"}); //Setup ancestors of the node
 b.addProperty(name,"color","0xF00"); //Set the color property of the node to red
-b.setInputNames(name,{"fromAncestor1", "fromAncestor2"}); //Setting the inputs names, order is preserved, this modify the inputCount accordingly.
+b.setNodeInputNames(name,{"fromAncestor1", "fromAncestor2"}); //Setting the inputs names, order is preserved, this modify the inputCount accordingly.
 ```
 For concrete examples, see [GEXFLoader](https://github.com/stdgregwar/elve/blob/master/Plugins/GEXFLoader/GEXFLoader.cpp) or [BLIFLoader](https://github.com/stdgregwar/elve/blob/master/Plugins/BlifLoaderPlugin/BlifLoader.cpp)
 ## Loading Hierarchies
