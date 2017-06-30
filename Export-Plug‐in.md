@@ -5,18 +5,6 @@ further use.
 
 Default export plug-in is [SvgExporter](https://github.com/stdgregwar/elve/tree/master/Plugins/SvgExporterPlugin).
 
-# Usage
-
-The use file writer plug-ins their shared libraries (.so, .dll, .dynlib) must be placed in:
-
-    <elve_root>/plugins/loaders
-
-they are then available through the _File->Export_ menu and through the CLI by issuing commands of this form:
-
-    save_<plugin_cli_name> <filepath>
-
-Using CLI or GUI is fully equivalent, as the GUI button will construct the commands and issue them.
-
 # Development
 ## Basics
 
@@ -76,3 +64,15 @@ A useful method of the [Elve::FileExporterPlugin](https://stdgregwar.github.io/e
 Which ensure a Qt's QGraphicsScene is loaded (if possible) and returns it.
 
 Please note that one could also use directly pieces of information available through _Elve::ExtendedGraph_, such as NodePositions, to output a graphical file, although this could be by far less trivial.
+
+# Usage
+
+The use file writer plug-ins their shared libraries (.so, .dll, .dynlib) must be placed in:
+
+    <elve_root>/plugins/loaders
+
+they are then available through the _File->Export_ menu and through the CLI by issuing commands of this form:
+
+    save_<plugin_cli_name> <filepath>
+
+Using CLI or GUI is fully equivalent, as the GUI button will construct the commands and issue them.
