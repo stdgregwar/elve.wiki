@@ -34,6 +34,11 @@ sudo make install
 
 Will install ELVE for the current user, adding the _~/.elve_ folder to the $HOME directory.
 
+### Shared Libraries
+
+Qmake will install the required libElveCore.so to /usr/lib, if this is not the right folder for the user distribution, as this is the case for ubuntu, adding a symbolic link to it from the right folder fixes dynamic linking errors.
+
+### Install Without Admin Rights
 
 If, for permissions reasons, ELVE could not be installed with sudo. It is still useful to run
 
