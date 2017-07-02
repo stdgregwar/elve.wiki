@@ -3,8 +3,7 @@
 The following software is required in order to build and use ELVE.
 
 * Qt (5.7 or later)
-* git
-* boost (1.6 or later)
+* boost (1.60 or later)
 * g++ (6.2.0 or later)
 * libstdc++6 (for full c++11 support)
 
