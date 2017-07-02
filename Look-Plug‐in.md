@@ -2,17 +2,6 @@ Look plug-ins define how nodes are drawn to the screen, and how the user can fur
 
 Default look plug-ins are [BasicLook](https://github.com/stdgregwar/elve/tree/master/Plugins/BasicLookPlugin) and 
 [BlockLook](https://github.com/stdgregwar/elve/tree/master/Plugins/BlockLookPlugin).
-# Usage
-
-To use looks plug-ins their shared libraries (.so,.dll,.dynlib...) must be placed in:
-
-    <elve_root>/plugins/looks
-
-they are then available trough the _Look_ menu and trough the CLI by issuing commands of this form:
-
-    <look_cli_name>_look [options]
-
-Using CLI or GUI is fully equivalent, as the GUI button will construct the commands and issue them.
 
 # Development
 
@@ -141,3 +130,15 @@ The latter allows to decide the way (the [QPen](http://doc.qt.io/qt-5/qpen.html)
 This pattern allow the engine to group the edges by Pens, drawing them by groups sharing same drawing settings.
 
 Examples can be found in [BasicEdgeLook](https://github.com/stdgregwar/elve/blob/master/Plugins/BasicLookPlugin/BasicEdgeLook.cpp) and [BlockEdgeLook](https://github.com/stdgregwar/elve/blob/master/Plugins/BlockLookPlugin/BlockEdgeLook.cpp)
+
+# Usage
+
+To use looks plug-ins their shared libraries (.so,.dll,.dynlib...) must be placed in:
+
+    <elve_root>/plugins/looks
+
+they are then available trough the _Look_ menu and trough the CLI by issuing commands of this form:
+
+    <look_cli_name>_look [options]
+
+Using CLI or GUI is fully equivalent, as the GUI button will construct the commands and issue them.
