@@ -22,7 +22,7 @@ Building ELVE is straight forward:
 ```
 mkdir build
 cd build
-qmake ..
+qmake CONFIG+=release ..
 make
 ```
 
