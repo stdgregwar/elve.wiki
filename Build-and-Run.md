@@ -1,3 +1,46 @@
+# Build
+
+Building ELVE is straight forward:
+
+```
+mkdir build
+cd build
+qmake ..
+make
+```
+
+# Install
+
+```
+sudo make install
+```
+
+Will install ELVE for the current user, adding the _~/.elve_ folder to the $HOME directory.
+
+
+If, for permissions reasons, ELVE could not be installed with sudo. It is still useful to run
+
+```
+make install
+```
+
+As this will create the folder in the $HOME directory and add a _RunElve_ script to the _build/Elve_ directory.
+
+# Run
+
+Once installed, ELVE can be run this way:
+
+```
+Elve
+```
+
+or this way if the user could not install it with sudo:
+
+```
+#in build/Elve
+./RunElve
+```
+
 # Stdin control
 
 ELVE terminal allows issuing commands. But often we would rather execute a whole script or have commands coming from another software. 
@@ -6,7 +49,7 @@ Since the standard input is redirected automatically to the internal terminal, y
 
     cat myelvescript | ./Elve
 
-Elve script files are simply either semi-colon separated or newline separated list of commands.
+ELVE script files are simply either semi-colon separated or newline separated list of commands.
 
 Sample script content:
 
