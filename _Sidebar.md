@@ -1,7 +1,7 @@
 * [Home](https://github.com/stdgregwar/elve/wiki)
 * [[First Steps]]
 * [[Quick Reference]]
-* [[Stdin Control]]
+* [[Build and Run]]
 * [[Writing Plug‐ins]]
   * [[Loader Plug‐in]]
   * [[Export Plug‐in]]
