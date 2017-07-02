@@ -8,6 +8,7 @@ ELVE's framework consists of the following parts.
 * Plug-ins, which extend the behaviour of the tool. The plug-ins can be loaded both by the stand-alone ELVE application and the core library that can be embedded into any other software.
 
 ### Begin with ELVE
+* [[Build and Run]] page provide details about building and launching ELVE.
 * [[First Steps]] page provide a walkthrough of a simple ELVE usage.
 * [[Quick Reference]] page explains the general usage of ELVE.
 * [[Writing Plug‐ins]] page explains how to develop plugins to extend ELVE.
