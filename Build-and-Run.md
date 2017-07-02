@@ -1,3 +1,5 @@
+# Stdin control
+
 ELVE terminal allows issuing commands. But often we would rather execute a whole script or have commands coming from another software. 
 
 Since the standard input is redirected automatically to the internal terminal, you can pipe your script files to Elve like this:
